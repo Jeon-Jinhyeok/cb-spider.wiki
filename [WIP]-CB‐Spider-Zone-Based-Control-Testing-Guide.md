@@ -45,15 +45,14 @@ Verify the zone information of the provisioned resources(Subnet, Disk, VM).
 - Resource details include accurate zone information.
 
 #### Examples:
-
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9cc045bf-8393-4bad-93fc-28b87d2dce93" alt="VPC/Subnet Management" width="65%">
+  <img src="https://github.com/user-attachments/assets/3239651f-72c6-4b83-b514-2067b1ff4297" alt="VPC/Subnet Management" width="65%">
   <br>
   <em>Figure 1: VPC/Subnet Management</em>
 </p>
 <br>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4db34c2d-ca75-44e3-819d-a9f443045233" alt="Disk Management" width="65%">
+  <img src="https://github.com/user-attachments/assets/9544ff1d-e6e4-417e-92bc-f09cf5986412" alt="Disk Management" width="65%">
   <br>
   <em>Figure 2: Disk Management</em>
 </p>
