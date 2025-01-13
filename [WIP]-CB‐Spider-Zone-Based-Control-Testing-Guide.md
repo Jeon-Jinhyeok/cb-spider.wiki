@@ -46,13 +46,13 @@ Verify the zone information of the provisioned resources(Subnet, Disk, VM).
 
 #### Examples:
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/3239651f-72c6-4b83-b514-2067b1ff4297" alt="VPC/Subnet Management" width="65%">
+  <img src="https://github.com/user-attachments/assets/3239651f-72c6-4b83-b514-2067b1ff4297" alt="VPC/Subnet Management" width="75%">
   <br>
   <em>Figure 1: VPC/Subnet Management</em>
 </p>
 <br>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9544ff1d-e6e4-417e-92bc-f09cf5986412" alt="Disk Management" width="65%">
+  <img src="https://github.com/user-attachments/assets/9544ff1d-e6e4-417e-92bc-f09cf5986412" alt="Disk Management" width="75%">
   <br>
   <em>Figure 2: Disk Management</em>
 </p>
