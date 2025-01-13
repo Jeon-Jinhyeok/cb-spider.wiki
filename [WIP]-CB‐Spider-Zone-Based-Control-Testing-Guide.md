@@ -3,12 +3,12 @@
 ## Table of Contents
 
 - [What is Zone-Based Control?](https://github.com/cloud-barista/cb-spider/wiki/Zone%E2%80%90based-Control)
-- [Environment Setup](https://chatgpt.com/c/67847413-12a4-800f-b5d5-83010fc4a2d9#environment-setup)
-- [Test Cases](https://chatgpt.com/c/67847413-12a4-800f-b5d5-83010fc4a2d9#test-cases)
-  - [Case 1: Check Resource Zone Information](https://chatgpt.com/c/67847413-12a4-800f-b5d5-83010fc4a2d9#case-1-check-resource-zone-information)
-  - [Case 2: Default Zone Test](https://chatgpt.com/c/67847413-12a4-800f-b5d5-83010fc4a2d9#case-2-default-zone-test)
-  - [Case 3: Target Zone Test](https://chatgpt.com/c/67847413-12a4-800f-b5d5-83010fc4a2d9#case-3-target-zone-test)
-  - [Case 4: Verify Zone Mismatch Error Message](https://chatgpt.com/c/67847413-12a4-800f-b5d5-83010fc4a2d9#case-4-verify-zone-mismatch-error-message)
+- [Environment Setup](#environment-setup)
+- [Test Cases](#test-cases)
+  - [Case 1: Check Resource Zone Information](#case-1-check-resource-zone-information)
+  - [Case 2: Default Zone Test](#case-2-default-zone-test)
+  - [Case 3: Target Zone Test](#case-3-target-zone-test)
+  - [Case 4: Verify Zone Mismatch Error Message](#case-4-verify-zone-mismatch-error-message)
 
 ---
 
