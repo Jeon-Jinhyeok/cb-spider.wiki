@@ -18,7 +18,7 @@
 - CB-SPIDER: 0.10.1
 - CSP: AWS
 - Region: us-east-2
-- Default Zone(Connection): us-east-2a (United States, Ohio)
+- Default Zone: us-east-2a (United States, Ohio)
 - Target Zone: us-east-2b (United States, Ohio)
 - VM Spec: t2.micro
 - VM Image: ami-00afc76f2b7273d3b
