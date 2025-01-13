@@ -72,8 +72,8 @@ Verify the zone information of the provisioned resources(Subnet, Disk, VM).
 Test resource provisioning in the default zone (`us-east-2a`).
 
 #### Steps:
-1. Create a subnet `s1` in the default zone (us-east-2a).
-2. Create a disk `d1` in the default zone.
+1. Create a subnet `s1` and disk `d1` in the default zone (us-east-2a).
+2. Create a Security Group for `s1`.
 3. Provision a VM in the subnet `s1`.
 4. Attach the disk `d1` to the VM.
 5. Detach the disk `d1` from the VM.
@@ -108,8 +108,8 @@ Test resource provisioning in the default zone (`us-east-2a`).
 Test resource provisioning in the target zone (`us-east-2b`).
 
 #### Steps:
-1. Create a subnet `s2` in the target zone (`us-east-2b`).
-2. Create a disk `d2` in the target zone.
+1. Create a subnet `s2` and disk `d2` in the target zone (`us-east-2b`).
+2. Create a Security Group for `s2`
 3. Provision a `VM2` in the subnet `s2`.
 4. Attach the disk `d2` to the `VM2`.
 5. Detach the disk `d2` from the `VM2`.
@@ -124,12 +124,12 @@ Test resource provisioning in the target zone (`us-east-2b`).
 <table align="center">
   <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/787174c8-4a17-42a6-b7a5-e425afedc9dd" alt="Disk Attach to Target Zone" width="100%">
+      <img src="https://github.com/user-attachments/assets/55d96800-0c18-43d1-9deb-58d692fc43b9" width="100%">
       <br>
       <em>Figure 6: Disk Attach to Target Zone</em>
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/b1c02b13-72dc-4f72-ad63-83e34241a6dc" alt="Disk Detach from Target Zone" width="100%">
+      <img src="https://github.com/user-attachments/assets/33fde572-f847-4163-91fa-71d51084ff10" alt="Disk Detach from Target Zone" width="100%">
       <br>
       <em>Figure 7: Disk Detach from Target Zone</em>
     </td>
