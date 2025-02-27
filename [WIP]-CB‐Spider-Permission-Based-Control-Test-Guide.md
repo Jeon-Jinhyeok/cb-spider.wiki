@@ -1,9 +1,17 @@
 # **Cloud Resource Permission Based Control Test**
 
-<!--StartFragment--><html><head></head><body><h1><strong>Permission Based Control Testing Guide</strong></h1>
 <h2>📌 Permission Based Control Test 개요</h2>
 <p>Permission Based Control은 다양한 <strong>클라우드 리소스</strong>(<code inline="">VPC</code>, <code inline="">Subnet</code>, <code inline="">Security Group</code>, <code inline="">Key Pair</code>, <code inline="">VM</code>)에 대해 <strong>권한을 기반으로 읽기/쓰기를 수행하는 것을 말합니다.<br>
 Permission Based Cointrol Test에서는 각 리소스에 대해 <strong>읽기/쓰기 권한이 다른 Connection</strong>에서 생성, 조회, 삭제할 수 있는지 검증합니다.</p>
+
+## 📜 목차
+
+1. [프로젝트 구조](#-프로젝트-구조)
+2. [Connection 설정](#-connection-설정)
+3. [테스트 흐름](#-테스트-흐름)
+4. [환경 설정](#-환경-설정-setupenv-적용-필요)
+5. [테스트 실행 방법](#-테스트-실행-방법)
+6. [결론](#-결론)
 
 ---
 
@@ -90,7 +98,7 @@ export VM_IMAGE=ami-00978328f54e31526
 export VM_SPEC=t2.micro%
 ```
 
-이후 `. setup.env` 또는 `source setup.env`를 실행하여 환경 변수를 적용해야 합니다.
+이후 `source setup.env`를 실행하여 환경 변수를 적용해야 합니다.
 
 ---
 
